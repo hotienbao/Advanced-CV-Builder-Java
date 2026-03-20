@@ -1,0 +1,68 @@
+{
+  "fullName": "Nguyễn Văn Anh",
+  "jobTitle": "Senior Software Engineer",
+  "email": "nguyenvananh@email.com",
+  "phone": "0912 345 678",
+  "address": "Quận 1, TP. Hồ Chí Minh",
+  "website": "https://nguyenvananh.dev",
+  "linkedin": "linkedin.com/in/nguyenvananh",
+  "summary": "Kỹ sư phần mềm với 5 năm kinh nghiệm phát triển ứng dụng web và mobile. Thành thạo Java, Spring Boot, React. Đam mê xây dựng các sản phẩm scalable và maintainable. Luôn cập nhật công nghệ mới và đóng góp tích cực cho team.",
+  "avatarPath": "",
+  "templateId": "modern-red",
+  "experiences": [
+    {
+      "title": "FPT Software",
+      "subtitle": "Senior Java Developer",
+      "period": "2022 – Hiện tại",
+      "description": "- Thiết kế và xây dựng microservices với Spring Boot, Kafka\n- Lead team 5 người, review code và mentoring junior\n- Tối ưu hiệu năng hệ thống, giảm latency 40%\n- Tích hợp CI/CD với Jenkins, Docker, Kubernetes"
+    },
+    {
+      "title": "VNG Corporation",
+      "subtitle": "Backend Developer",
+      "period": "2020 – 2022",
+      "description": "- Phát triển REST API cho hệ thống thanh toán xử lý 1M+ giao dịch/ngày\n- Thiết kế database schema, tối ưu query MySQL và Redis cache\n- Tham gia dự án migration từ monolith sang microservices"
+    }
+  ],
+  "educations": [
+    {
+      "title": "Đại học Bách Khoa TP.HCM",
+      "subtitle": "Kỹ sư Công nghệ Thông tin",
+      "period": "2016 – 2020",
+      "description": "- Tốt nghiệp loại Giỏi, GPA 3.6/4.0\n- Đồ án tốt nghiệp: Hệ thống nhận dạng khuôn mặt real-time"
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Platform",
+      "subtitle": "Tech Lead | Spring Boot, React, PostgreSQL",
+      "period": "2023",
+      "description": "- Xây dựng nền tảng thương mại điện tử hỗ trợ 10,000+ người dùng đồng thời\n- Tích hợp thanh toán VNPay, Momo, ZaloPay\n- Triển khai trên AWS với auto-scaling"
+    },
+    {
+      "title": "Real-time Chat App",
+      "subtitle": "Personal Project | WebSocket, Redis, Vue.js",
+      "period": "2022",
+      "description": "- Ứng dụng chat realtime với nhóm, file sharing, emoji\n- Sử dụng WebSocket và Redis Pub/Sub cho messaging"
+    }
+  ],
+  "skills": [
+    "Java|95",
+    "Spring Boot|90",
+    "React / JavaScript|80",
+    "Docker & Kubernetes|75",
+    "PostgreSQL / MySQL|85",
+    "Redis|80",
+    "Git / CI-CD|90",
+    "AWS (EC2, S3, RDS)|70"
+  ],
+  "certifications": [
+    "AWS Certified Developer – Associate (2023)",
+    "Oracle Certified Professional: Java SE 17 (2022)",
+    "Giải Nhì – Hackathon FPT 2021"
+  ],
+  "languages": [
+    "Tiếng Việt|Bản ngữ",
+    "Tiếng Anh|B2 – TOEIC 850",
+    "Tiếng Nhật|N3"
+  ]
+}

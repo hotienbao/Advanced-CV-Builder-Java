@@ -1,0 +1,12 @@
+cvbuilder\model\CVData.class
+cvbuilder\util\Validator.class
+cvbuilder\model\CVData$Entry.class
+cvbuilder\template\TemplateEngine.class
+cvbuilder\util\JsonUtils.class
+cvbuilder\ui\MainView.class
+cvbuilder\ui\CVBuilderApp.class
+cvbuilder\ui\EntryListPanel$EntryRow.class
+cvbuilder\ui\TagListPanel.class
+cvbuilder\util\ExportUtils.class
+cvbuilder\util\Validator$ValidationResult.class
+cvbuilder\ui\EntryListPanel.class
